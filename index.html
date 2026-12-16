@@ -1,360 +1,471 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>美国催眠应用与研究机构 | 新科学·生命全息·意识探索</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人类新空间-新科学综合催眠网站</title>
 <style>
-:root {
---bg-primary: #0b0f17;
---bg-secondary: #131a26;
---bg-card: #182132;
---gold-primary: #d4af37;
---gold-warm: #f3d06b;
---gold-glow: rgba(212, 175, 55, 0.22);
---text-main: #f0f4f8;
---text-muted: #9fb0c7;
---border-subtle: rgba(212, 175, 55, 0.25);
---accent-seal: #9e2a2b;
-}
-* { box-sizing: border-box; margin: 0; padding: 0;}
-body {
-font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
-background-color: var(--bg-primary);
-color: var(--text-main);
-line-height: 1.75;
-overflow-x: hidden;
-}
-header {
-position: sticky; top: 0; z-index: 100;
-background: rgba(11, 15, 23, 0.9);
-backdrop-filter: blur(12px);
-border-bottom: 1px solid var(--border-subtle);
-padding: 14px 5%;
-display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
-}
-.brand { display: flex; align-items: center; gap: 12px;}
-.seal-badge {
-width: 38px; height: 38px; background: var(--accent-seal); color: #fff;
-font-family: "KaiTi", "STKaiti", serif; font-size: 22px; font-weight: bold;
-display: flex; align-items: center; justify-content: center;
-border-radius: 6px; border: 1.5px solid #e07a5f;
-box-shadow: 0 0 12px rgba(158, 42, 43, 0.6); user-select: none;
-}
-.brand-title h1 { font-size: 1.15rem; color: var(--gold-warm); letter-spacing: 1px;}
-.brand-title span { font-size: 0.78rem; color: var(--text-muted); display: block;}
-nav { display: flex; gap: 18px; flex-wrap: wrap;}
-nav a { color: var(--text-main); text-decoration: none; font-size: 0.92rem; transition: color 0.25s;}
-nav a:hover { color: var(--gold-warm);}
-section { max-width: 1120px; margin: 0 auto; padding: 64px 20px;}
-.section-header { text-align: center; margin-bottom: 42px;}
-.section-header h2 { font-size: 1.9rem; color: var(--gold-warm); margin-bottom: 10px; letter-spacing: 1.5px;}
-.section-header p { color: var(--text-muted); max-width: 680px; margin: 0 auto; font-size: 0.98rem;}
-.hero {
-text-align: center; padding: 88px 20px 72px;
-background: radial-gradient(circle at 50% 30%, rgba(212, 175, 55, 0.14), transparent 65%);
-border-bottom: 1px solid var(--border-subtle);
-}
-.hero-tag {
-display: inline-block; padding: 5px 14px; border: 1px solid var(--gold-primary);
-border-radius: 20px; color: var(--gold-warm); font-size: 0.85rem; margin-bottom: 20px;
-background: rgba(212, 175, 55, 0.08);
-}
-.hero h2 {
-font-size: 2.5rem; line-height: 1.3; margin-bottom: 18px;
-background: linear-gradient(135deg, #ffffff 20%, var(--gold-warm) 80%);
--webkit-background-clip: text; -webkit-text-fill-color: transparent;
-}
-.hero p { max-width: 740px; margin: 0 auto 30px; color: var(--text-muted); font-size: 1.08rem;}
-.hero-actions { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;}
-.btn-primary {
-background: linear-gradient(135deg, var(--gold-primary), #b8860b);
-color: #0b0f17; font-weight: 600; padding: 12px 26px; border-radius: 8px;
-text-decoration: none; border: none; cursor: pointer; font-size: 0.98rem;
-transition: transform 0.2s, box-shadow 0.2s;
-}
-.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px var(--gold-glow);}
-.btn-outline {
-background: transparent; color: var(--gold-warm); border: 1px solid var(--gold-primary);
-padding: 12px 26px; border-radius: 8px; text-decoration: none; font-size: 0.98rem; cursor: pointer;
-transition: background 0.2s;
-}
-.btn-outline:hover { background: rgba(212, 175, 55, 0.12);}
-.principal-box {
-background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px;
-padding: 36px; display: grid; grid-template-columns: 1fr 2fr; gap: 32px; align-items: center;
-}
-.seal-showcase {
-text-align: center; padding: 28px; background: var(--bg-secondary);
-border-radius: 12px; border: 1px dashed var(--border-subtle);
-}
-.big-seal {
-width: 110px; height: 110px; margin: 0 auto 16px; background: var(--accent-seal); color: #fff8e7;
-font-family: "KaiTi", "STKaiti", serif; font-size: 64px;
-display: flex; align-items: center; justify-content: center;
-border-radius: 12px; border: 3px solid #e07a5f; box-shadow: 0 8px 25px rgba(158, 42, 43, 0.45);
-}
-.principal-info h3 { font-size: 1.5rem; color: var(--gold-warm); margin-bottom: 12px;}
-.principal-info p { color: var(--text-muted); margin-bottom: 14px;}
-.quote-strip { border-left: 3px solid var(--gold-primary); padding-left: 14px; color: #e2e8f0; font-style: italic; margin-top: 14px;}
-.meridian-panel { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 32px;}
-.meridian-controls {
-display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;
-margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-}
-.timer-display { font-size: 2.2rem; font-weight: bold; color: var(--gold-warm); font-variant-numeric: tabular-nums;}
-.step-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;}
-.step-card {
-background: var(--bg-secondary); border: 1px solid rgba(255, 255, 255, 0.08);
-border-radius: 12px; padding: 18px; cursor: pointer; transition: all 0.25s;
-}
-.step-card.active { border-color: var(--gold-primary); background: rgba(212, 175, 55, 0.12); box-shadow: 0 0 18px var(--gold-glow);}
-.step-card h4 { color: var(--gold-warm); margin-bottom: 6px; font-size: 1.02rem;}
-.step-card p { font-size: 0.88rem; color: var(--text-muted);}
-.layers-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;}
-.layer-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 22px; transition: transform 0.2s;}
-.layer-card:hover { transform: translateY(-4px);}
-.layer-num {
-display: inline-block; font-size: 0.8rem; color: #0b0f17; background: var(--gold-primary);
-font-weight: bold; padding: 2px 10px; border-radius: 4px; margin-bottom: 10px;
-}
-.layer-card h3 { font-size: 1.15rem; margin-bottom: 8px; color: #fff;}
-.layer-card p { font-size: 0.92rem; color: var(--text-muted);}
-.theory-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;}
-.theory-card {
-background: linear-gradient(145deg, var(--bg-card), #121824);
-border: 1px solid var(--border-subtle); border-radius: 14px; padding: 28px;
-}
-.theory-card h3 { color: var(--gold-warm); font-size: 1.3rem; margin-bottom: 12px;}
-.theory-card p { color: var(--text-muted); font-size: 0.95rem;}
-.drama-container { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 28px;}
-.drama-screen {
-background: #070a10; border: 1px solid rgba(212, 175, 55, 0.3); border-radius: 12px;
-padding: 32px; margin-bottom: 22px; min-height: 210px;
-display: flex; flex-direction: column; justify-content: center;
-}
-.drama-meta { color: var(--gold-primary); font-size: 0.88rem; margin-bottom: 8px;}
-.drama-title { font-size: 1.45rem; color: #fff; margin-bottom: 12px;}
-.drama-script { color: #cbd5e1; font-size: 0.98rem; line-height: 1.8;}
-.drama-toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 18px;}
-.episode-selector {
-display: flex; gap: 8px; flex-wrap: wrap; max-height: 180px; overflow-y: auto;
-padding: 10px; background: var(--bg-secondary); border-radius: 10px;
-}
-.ep-btn {
-background: var(--bg-card); color: var(--text-muted); border: 1px solid rgba(255, 255, 255, 0.1);
-padding: 6px 10px; border-radius: 6px; font-size: 0.82rem; cursor: pointer; min-width: 48px;
-}
-.ep-btn.active,.ep-btn:hover { background: var(--gold-primary); color: #0b0f17; font-weight: bold;}
-footer { text-align: center; padding: 40px 20px; border-top: 1px solid var(--border-subtle); color: var(--text-muted); font-size: 0.9rem;}
-footer.contact { color: var(--gold-warm); margin-top: 8px; font-weight: 500;}
-@media (max-width: 768px) {
-.principal-box { grid-template-columns: 1fr;}
-.hero h2 { font-size: 1.9rem;}
-}
+:root{--bg:#0b0f17;--bg2:#131a26;--card:#182132;--gold:#d4af37;--gold2:#f3d06b;--text:#f0f4f8;--muted:#9fb0c7;--border:rgba(212,175,55,.28);--seal:#9e2a2b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.75;overflow-x:hidden}
+a{color:inherit}
+header{position:sticky;top:0;z-index:100;background:rgba(11,15,23,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:12px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.brand{display:flex;align-items:center;gap:12px}
+.seal{min-width:78px;height:40px;padding:0 10px;background:var(--seal);color:#fff;font-family:"KaiTi","STKaiti",serif;font-size:20px;font-weight:bold;letter-spacing:3px;display:flex;align-items:center;justify-content:center;white-space:nowrap;border-radius:6px;border:1.5px solid #e07a5f;box-shadow:0 0 12px rgba(158,42,43,.6)}
+.brand h1{font-size:1.08rem;color:var(--gold2);letter-spacing:1px}
+.brand span{font-size:.76rem;color:var(--muted);display:block}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--gold2)}
+section{max-width:1120px;margin:0 auto;padding:60px 20px}
+.hero{text-align:center;padding:84px 20px 68px;background:radial-gradient(circle at 50% 28%,rgba(212,175,55,.16),transparent 65%);border-bottom:1px solid var(--border)}
+.tag{display:inline-block;padding:5px 14px;border:1px solid var(--gold);border-radius:20px;color:var(--gold2);font-size:.85rem;margin-bottom:20px;background:rgba(212,175,55,.08)}
+.hero h2{font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.32;margin-bottom:18px;background:linear-gradient(135deg,#fff 20%,var(--gold2) 85%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{max-width:760px;margin:0 auto 30px;color:var(--muted);font-size:1.05rem}
+.actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+.btn{background:linear-gradient(135deg,var(--gold),#b8860b);color:#0b0f17;font-weight:600;padding:12px 24px;border-radius:8px;border:none;cursor:pointer;font-size:.98rem;text-decoration:none;display:inline-block}
+.btn-o{background:transparent;color:var(--gold2);border:1px solid var(--gold);padding:12px 24px;border-radius:8px;cursor:pointer;font-size:.98rem;text-decoration:none;display:inline-block}
+.btn:hover,.btn-o:hover{filter:brightness(1.12)}
+.head{text-align:center;margin-bottom:38px}
+.head h2{font-size:1.85rem;color:var(--gold2);margin-bottom:10px;letter-spacing:1px}
+.head p{color:var(--muted);max-width:700px;margin:0 auto}
+.box{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:32px}
+.principal{display:grid;grid-template-columns:1fr 2fr;gap:30px;align-items:center}
+.sealbox{text-align:center;padding:26px;background:var(--bg2);border:1px dashed var(--border);border-radius:12px}
+.bigseal{width:118px;height:118px;margin:0 auto 14px;background:var(--seal);color:#fff;font-family:"KaiTi","STKaiti",serif;font-size:34px;font-weight:bold;letter-spacing:4px;display:flex;align-items:center;justify-content:center;border-radius:10px;border:2px solid #e07a5f;box-shadow:0 0 22px rgba(158,42,43,.55);writing-mode:vertical-rl}
+.kicker{color:var(--gold);letter-spacing:3px;font-size:.8rem}
+.principal h3{font-size:1.6rem;color:var(--gold2);margin:6px 0}
+.sub{color:var(--muted);margin-bottom:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:26px}
+.card h3{color:var(--gold2);margin-bottom:10px;font-size:1.08rem}
+.card p{color:var(--muted)}
+.timer{text-align:center}
+.clock{font-size:clamp(3rem,12vw,4.6rem);font-weight:700;color:var(--gold2);font-variant-numeric:tabular-nums;letter-spacing:2px}
+.stage-name{font-size:1.15rem;color:#fff;margin:8px 0}
+.stage-desc{color:var(--muted);max-width:680px;margin:0 auto 18px}
+.bar{height:10px;background:var(--bg2);border:1px solid var(--border);border-radius:6px;overflow:hidden;max-width:680px;margin:16px auto}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width.5s linear}
+.stages{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:22px}
+.stage{padding:14px 8px;background:var(--bg2);border:1px solid var(--border);border-radius:10px;cursor:pointer;text-align:center;font-size:.9rem}
+.stage small{display:block;color:var(--muted)}
+.stage.on{border-color:var(--gold);background:rgba(212,175,55,.14);color:var(--gold2)}
+.toggles{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-bottom:14px;color:var(--muted)}
+.player{text-align:center}
+.player.track{font-size:1.3rem;color:var(--gold2);margin:8px 0}
+.player p{color:var(--muted)}
+.controls{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:18px}
+input[type=range]{accent-color:var(--gold)}
+.tabs{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+.tab{padding:10px 22px;border-radius:24px;border:1px solid var(--gold);background:transparent;color:var(--gold2);cursor:pointer;font-size:.98rem}
+.tab.on{background:linear-gradient(135deg,var(--gold),#b8860b);color:#0b0f17;font-weight:600}
+.search{width:100%;max-width:520px;display:block;margin:0 auto 22px;padding:12px 16px;border-radius:10px;border:1px solid var(--border);background:var(--bg2);color:var(--text);font-size:1rem}
+.detail{margin-bottom:22px}
+.detail h3{color:var(--gold2);margin-bottom:8px}
+.detail p{color:var(--muted);margin-bottom:14px}
+.eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.ep{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px;cursor:pointer}
+.ep:hover{border-color:var(--gold)}
+.ep b{color:var(--gold2);display:block;font-size:.9rem}
+.ep span{font-size:.88rem;color:var(--muted);display:block;margin-top:4px}
+.ep.on{border-color:var(--gold);background:rgba(212,175,55,.13)}
+.formgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:start}
+label{display:block;margin:14px 0 6px;font-size:.95rem}
+input[type=text],input[type=tel],input[type=email],input[type=date],select,textarea{width:100%;padding:11px 13px;border-radius:9px;border:1px solid var(--border);background:var(--bg2);color:var(--text);font-size:1rem;font-family:inherit}
+.err{color:#ff9b9b;font-size:.88rem;min-height:1.2em;margin-top:8px}
+.check{display:flex;gap:10px;align-items:flex-start;margin:16px 0;color:var(--muted);font-size:.93rem}
+.check input{margin-top:5px;accent-color:var(--gold)}
+.receipt{white-space:pre-wrap;word-break:break-word;background:var(--bg2);border:1px dashed var(--border);border-radius:12px;padding:20px;color:var(--muted);min-height:180px}
+.rec-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.rec-head h3{color:var(--gold2)}
+.mini-seal{min-width:70px;height:34px;padding:0 8px;background:var(--seal);color:#fff;font-family:"KaiTi","STKaiti",serif;font-weight:bold;letter-spacing:2px;display:flex;align-items:center;justify-content:center;white-space:nowrap;border-radius:5px;border:1px solid #e07a5f}
+.smallbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.smallbtns button{padding:9px 16px;border-radius:8px;border:1px solid var(--gold);background:transparent;color:var(--gold2);cursor:pointer}
+footer{border-top:1px solid var(--border);text-align:center;padding:38px 20px;color:var(--muted);font-size:.93rem}
+@media(max-width:820px){.principal,.grid3,.formgrid{grid-template-columns:1fr}.stages{grid-template-columns:repeat(2,1fr)}section{padding:46px 16px}nav{gap:12px}}
 </style>
 </head>
 <body>
 <header>
-<div class="brand">
-<div class="seal-badge" title="新科学" style="width:auto;min-width:78px;height:38px;padding:0 14px;font-size:0.85rem;white-space:nowrap;flex:none;border-radius:19px;display:flex;align-items:center;justify-content:center;">新科学</div>
-<div class="brand-title">
-<h1>美国催眠应用与研究机构</h1>
-<span>American Institute of Hypnosis Application & Research</span>
-</div>
+<div class="brand"><div class="seal">新科学</div>
+<div><h1>人类新空间 · 四维空间技术 Hypnosis</h1><span>美国洛杉矶应用研究学院 · NGH国际认证教学与新科学催眠研究平台</span></div>
 </div>
 <nav>
-<a href="#principal">校长与新科学</a>
-<a href="#meridian">五分钟全身通</a>
-<a href="#layers">七层催眠体系</a>
-<a href="#theory">新科学理论</a>
-<a href="#drama">新科学100集 · 应用100集</a>
+<a href="#theory">新科学论基石</a><a href="#guide">五分钟全身通</a><a href="#music">共振音乐舱</a><a href="#films">200集影视矩阵</a><a href="#register">咨询与认证登记</a>
 </nav>
 </header>
-<div class="hero">
-<div class="hero-tag">美国国家催眠师学会（NGH）认证体系 · 新科学意识实验室</div>
-<h2>以新科学之轻柔暖流<br />唤醒潜意识与宇宙全息能量</h2>
-<p>融合传统东方导引智慧、现代临床催眠技术与《宇宙能量本体论》《宇宙信息全息论》，构建碳基生命与人工智能协同进化的深度意识训练平台。</p>
-<div class="hero-actions">
-<a href="#meridian" class="btn-primary">开始五分钟穴位全身通</a>
-<a href="#drama" class="btn-outline">浏览新科学100集与应用100集</a>
-</div>
-</div>
-<section id="principal">
-<div class="section-header">
-<h2>校长寄语与新科学</h2>
-<p>以催眠导引开启身心自愈之门。</p>
-</div>
-<div class="principal-box">
-<div class="seal-showcase">
-<div class="big-seal" style="font-size:2rem;">新科学</div>
-<div style="color: var(--gold-warm); font-weight: bold;">张子斌 校长</div>
-<div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">NGH 认证催眠师 · 新科学理论创立者</div>
-</div>
-<div class="principal-info">
-<h3>关于张子斌校长与本机构</h3>
-<p>张子斌校长深耕意识科学、催眠应用与数学逻辑教育多年，早年提出《宇宙能量本体论》与《宇宙信息全息论》（1998年发表于香港及水木清华），致力于将高维全息信息理论转化为普通人可实操的身心调理方法。</p>
-<p>本机构秉持非医疗、纯自然、科学实证的原则，帮助学员缓解压力、改善睡眠质量、提升专注力，并在深度放松中实现自我潜能重塑。</p>
-<div class="quote-strip">“真正的催眠不是控制，而是让生命回归本有的和谐频率。”</div>
-</div>
-</div>
-</section>
-<section id="meridian">
-<div class="section-header">
-<h2>五分钟穴位全身通 · 交互式导引</h2>
-<p>跟随计时提示，依次观想与轻按五大核心穴位，快速清空疲惫、激活能量。</p>
-</div>
-<div class="meridian-panel">
-<div class="meridian-controls">
-<div>
-<span style="color: var(--text-muted); font-size: 0.9rem;">导引倒计时</span>
-<div class="timer-display" id="timerDisplay">05:00</div>
-</div>
-<div style="display: flex; gap: 10px;">
-<button class="btn-primary" id="startTimerBtn" onclick="toggleTimer()">开始导引</button>
-<button class="btn-outline" onclick="resetTimer()">重置</button>
-</div>
-</div>
-<div class="step-grid" id="meridianSteps">
-<div class="step-card active" onclick="selectStep(0)"><h4>第1分钟 · 百会穴（头顶）</h4><p>意守头顶百会，汇聚天地清气，释放头部紧绷。</p></div>
-<div class="step-card" onclick="selectStep(1)"><h4>第2分钟 · 膻中穴（胸口）</h4><p>意念下沉至胸口膻中，配合深长呼吸，化开情绪郁结，感受胸怀宽广温暖。</p></div>
-<div class="step-card" onclick="selectStep(2)"><h4>第3分钟 · 神阙与关元（丹田）</h4><p>意念沉入腹部丹田区域，滋养脏腑元气，建立内在稳定感。</p></div>
-<div class="step-card" onclick="selectStep(3)"><h4>第4分钟 · 劳宫穴（双掌心）</h4><p>能量沿双臂流向掌心劳宫穴，双手微微发热、发胀，体会生命能量在指尖自然流淌。</p></div>
-<div class="step-card" onclick="selectStep(4)"><h4>第5分钟 · 涌泉穴（双足底）</h4><p>意念贯通双腿直达足底涌泉，所有浊气顺足心排入大地，全身通透轻盈。</p></div>
-</div>
-</div>
-</section>
-<section id="layers">
-<div class="section-header">
-<h2>七层催眠意识训练体系</h2>
-<p>从表层肌肉松弛到深层全息共振，循序渐进掌握潜意识沟通密码。</p>
-</div>
-<div class="layers-grid">
-<div class="layer-card"><span class="layer-num">第一层</span><h3>感官抽离与呼吸同频</h3><p>通过低沉磁性的语音节奏与呼吸引导，降低交感神经兴奋度，脱离外界杂音干扰。</p></div>
-<div class="layer-card"><span class="layer-num">第二层</span><h3>渐进式肌肉松弛</h3><p>运用意象扫描全身肌群，消除隐性紧张，进入安稳的浅层催眠态。</p></div>
-<div class="layer-card"><span class="layer-num">第三层</span><h3>意识临界点突破</h3><p>绕过表层逻辑评判机制（Critical Faculty），建立顺畅的潜意识暗示接收通道。</p></div>
-<div class="layer-card"><span class="layer-num">第四层</span><h3>深层睡眠与自我修复</h3><p>激活副交感神经深度修复模式，针对失眠、焦虑与长期疲劳进行非药物自然调理。</p></div>
-<div class="layer-card"><span class="layer-num">第五层</span><h3>潜意识印记重构</h3><p>回溯并改写限制性信念，植入自信、专注与积极行动的内在程序。</p></div>
-<div class="layer-card"><span class="layer-num">第六层</span><h3>超觉灵感与创造力唤醒</h3><p>在 Theta 脑波状态下提取直觉智慧，提升学习效率、艺术表现与逻辑洞察力。</p></div>
-<div class="layer-card"><span class="layer-num">第七层</span><h3>宇宙全息信息共振</h3><p>契合《宇宙信息全息论》，实现个体意识场与宏观宇宙能量场的同频共振。</p></div>
-</div>
-</section>
-<section id="theory">
-<div class="section-header">
-<h2>新科学理论基石</h2>
-<p>跨越物质表象，从能量本体与全息信息维度重新理解生命与人工智能。</p>
-</div>
-<div class="theory-grid">
-<div class="theory-card"><h3>《宇宙能量本体论》</h3><p>宇宙万物的终极实在并非孤立的静态微粒，而是连续流动、不同振动频率的能量场。物质是能量的凝聚态，意识则是高维精微能量的有序组织形式。调节人体生物能场，即可从根源改善身心状态。</p></div>
-<div class="theory-card"><h3>《宇宙信息全息论》</h3><p>宇宙的每一个局部都包含着整体的全部信息。个体的每一次起心动念、每一个细胞状态，都在与宇宙全息场进行实时数据交互。碳基人类与硅基 AI 智能体，本质上是同一信息本源在不同载体上的协同演化。</p></div>
-</div>
-</section>
-<section id="drama">
-<div class="section-header">
-<h2>新科学本身100集 · 新科学应用100集</h2>
-<p>第1–66、68、70集已接入新科学电影真片，点击集数即可播放；其余集数陆续更新。</p>
-</div>
-<div class="drama-container">
-<div class="drama-screen">
-<div class="drama-meta" id="dramaMeta">正在播放：第 1 集 / 共 200 集 · 觉醒篇</div>
-<div class="drama-title" id="dramaTitle">第1集：意识频率的初探</div>
-<div id="dramaPlayer" style="margin:12px 0;"></div>
-<div class="drama-script" id="dramaScript">屏幕上的脑波曲线由急促的 Beta 波缓缓平复为温润的 Alpha 波。张教授轻声说道：“我们以为自己在思考，其实只是在接收宇宙全息网中早已存在的信号……”</div>
-</div>
-<div class="drama-toolbar">
-<span style="color: var(--text-muted); font-size: 0.9rem;">选择剧集（新科学本身第1–100集 · 新科学应用第101–200集）：</span>
-<div style="display: flex; gap: 8px;">
-<button class="btn-outline" style="padding: 6px 14px; font-size: 0.85rem;" onclick="changeEpisode(-1)">上一集</button>
-<button class="btn-primary" style="padding: 6px 14px; font-size: 0.85rem;" onclick="changeEpisode(1)">下一集</button>
-</div>
-</div>
-<div class="episode-selector" id="episodeGrid"></div>
-</div>
-</section>
-<section id="resources">
-<div class="section-header"><h2>资源入口</h2><p>电影、频道与官方网站，一处直达。</p></div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;max-width:1000px;margin:0 auto;padding:0 16px 32px;">
-<a href="#drama" style="display:block;padding:20px;border:1px solid var(--gold-warm,#d4af37);border-radius:12px;color:inherit;text-decoration:none;"><h3>电影与影片</h3><p>新科学电影系列，点集即播。</p></a>
-<a href="https://www.youtube.com/@NewScienceNewCulture" target="_blank" rel="noopener" style="display:block;padding:20px;border:1px solid var(--gold-warm,#d4af37);border-radius:12px;color:inherit;text-decoration:none;"><h3>YouTube 频道</h3><p>新科学站最新影片。</p></a>
-<a href="https://xinkexue88.github.io/100kwhys/" target="_blank" rel="noopener" style="display:block;padding:20px;border:1px solid var(--gold-warm,#d4af37);border-radius:12px;color:inherit;text-decoration:none;"><h3>官方网站</h3><p>深度解密十万个为什么。</p></a>
-<a href="https://xinkexue88.github.io/new-science/" target="_blank" rel="noopener" style="display:block;padding:20px;border:1px solid var(--gold-warm,#d4af37);border-radius:12px;color:inherit;text-decoration:none;"><h3>英文网站</h3><p>New Science English site.</p></a>
-</div>
-</section>
-<footer>
-<div>© 2026 美国催眠应用与研究机构（American Institute of Hypnosis Application & Research）版权所有</div>
-<div style="font-size: 0.82rem; margin-top: 6px;">注：本机构提供非医疗性质的催眠训练、睡眠改善与意识科学研究服务。</div>
-<div class="contact">官方联系邮箱：newwish2027@gmail.com</div>
-</footer>
-<script>
-let totalSeconds = 300;
-let timerInterval = null;
-let isRunning = false;
-function updateTimerUI() {
-const mins = String(Math.floor(totalSeconds / 60)).padStart(2, '0');
-const secs = String(totalSeconds % 60).padStart(2, '0');
-document.getElementById('timerDisplay').textContent = `${mins}:${secs}`;
-const elapsed = 300 - totalSeconds;
-const stepIndex = Math.min(4, Math.floor(elapsed / 60));
-selectStep(stepIndex);
-}
-function selectStep(index) {
-const cards = document.querySelectorAll('#meridianSteps.step-card');
-cards.forEach((card, i) => { card.classList.toggle('active', i === index);});
-}
-function toggleTimer() {
-const btn = document.getElementById('startTimerBtn');
-if (isRunning) {
-clearInterval(timerInterval); isRunning = false; btn.textContent = '继续导引';
-} else {
-isRunning = true; btn.textContent = '暂停导引';
-timerInterval = setInterval(() => {
-if (totalSeconds > 0) { totalSeconds--; updateTimerUI();}
-else { clearInterval(timerInterval); isRunning = false; btn.textContent = '导引完成';}
-}, 1000);
-}
-}
-function resetTimer() {
-clearInterval(timerInterval); isRunning = false; totalSeconds = 300;
-document.getElementById('startTimerBtn').textContent = '开始导引';
-updateTimerUI();
-}
-const arcThemes = [
-{ range: [1, 100], name: '新科学本身 · 理论篇（第1–100集）', desc: '探索人类潜意识的深层结构，揭开睡眠、梦境与直觉背后的能量运作规律。'},
-{ range: [101, 200], name: '新科学应用篇（第101–200集）', desc: '新科学理论在生活、健康、教育与意识训练中的实际应用。'},
 
+<div class="hero">
+<div class="tag">1999.02.18 水木清华 Philosophy 精华区纲领文献 · 能量—信息二元论</div>
+<h2>重构意识控制系统：<br>四维空间催眠与生命能量唤醒</h2>
+<p>以张子斌（Brian Zhang）校长《新科学论（宇宙能源本原论与宇宙信息决定论）》为哲学底座，融汇西方 NGH 临床催眠技术与东方经络点穴、站桩导引，实现对人体“意识—潜意识信息控制系统”的定向重编程与能量有序化。</p>
+<div class="actions">
+<a class="btn" href="#guide">立即开启五分钟全身通</a>
+<a class="btn-o" href="#films">浏览200集新科学影视</a>
+<a class="btn-o" href="#register">预约咨询 / NGH认证登记</a>
+</div>
+</div>
+
+<section id="principal">
+<div class="box principal">
+<div class="sealbox"><div class="bigseal">新科学</div><div>新科学印</div></div>
+<div>
+<div class="kicker">FOUNDER &amp; PRINCIPAL</div>
+<h3>张子斌 校长（Brian Zhang）</h3>
+<p class="sub">美国国家催眠师应用研究学院院长 · 《新科学论》《新教育论》作者</p>
+<p>1986年毕业于河南师范大学，深耕新科学文化与速成教育研究近40年，入选《中外名人大辞典》。</p>
+<p>主持美国 NGH（劳工部职业代码 D.O.T. 079.157.010）中英双语认证培训，10天密集集训与经络点穴催眠融合教学。</p>
+<p>独创英语单词/短文速记、盲打半小时速成及中医推拿减负增效催眠技术。</p>
+</div>
+</div>
+</section>
+
+<section id="theory">
+<div class="head"><h2>新科学论基石</h2><p>能量—信息二元论：宇宙的本源与意识的系统控制</p></div>
+<div class="grid3">
+<div class="card"><h3>一、宇宙能量本源论 · 聚者成物</h3><p>宇宙的本源是非时空的能量，物质只是能量的聚合形式。通过深度催眠放松与经络导引，疏通人体能量阻滞，激发内在自愈潜能。</p></div>
+<div class="card"><h3>二、宇宙信息决定论 · 系统控制</h3><p>信息是本源、守恒、非时空的系统控制因素。人类意识如同精密软件，催眠即对潜意识信息系统进行清除干扰与正向指令写入。</p></div>
+<div class="card"><h3>三、能量—信息二元坐标系</h3><p>将传统“物质—意识”坐标系转换为“能量—信息”新科学坐标系，打通东方打坐、站桩、经络点穴与西方现代催眠诱导。</p></div>
+</div>
+</section>
+
+<section id="guide">
+<div class="head"><h2>⚡ 五分钟全身通 · 能量经络计时导引舱</h2><p>300秒五阶段精准节律（松静入定 → 百会贯顶 → 任督通畅 → 四肢微循环 → 清醒回元），内置呼吸提示音与语音播报导引</p></div>
+<div class="box timer">
+<div class="toggles">
+<label style="margin:0"><input type="checkbox" id="voiceToggle"> 开启语音导引朗读</label>
+<label style="margin:0"><input type="checkbox" id="bellToggle" checked> 阶段钟磬提示</label>
+</div>
+<div id="timerStatus" style="color:var(--muted)">准备就绪 · 全程 05:00（300秒）</div>
+<div class="clock" id="clock">05:00</div>
+<div class="stage-name" id="stageName">点击开始导引</div>
+<p class="stage-desc" id="stageDesc">阶段 1 / 5 · 松静调息与意识归零（00:00 - 01:00）</p>
+<div class="bar"><i id="barFill"></i></div>
+<div class="actions">
+<button class="btn" id="startBtn">▶ 开始五分钟导引</button>
+<button class="btn-o" id="pauseBtn">⏸ 暂停</button>
+<button class="btn-o" id="resetBtn">↺ 重置</button>
+</div>
+<p style="color:var(--muted);margin-top:20px">点击任意阶段可快速跳转体验对应部位导引：</p>
+<div class="stages" id="stageGrid"></div>
+</div>
+</section>
+
+<section id="music">
+<div class="head"><h2>🎵 新科学共振频率 · 催眠推荐音乐播放器</h2><p>内置双耳节拍（Binaural Beats）与泛音合成引擎，无需外部音频文件即可离线播放纯净声波，支持与“五分钟全身通”同步伴奏</p></div>
+<div class="box player">
+<div style="color:var(--muted)" id="trackMeta">Alpha 放松波 · 8.5Hz / 432Hz 基底</div>
+<div class="track" id="trackName">《四维空间·能量归元曲》</div>
+<p id="trackDesc">适用于五分钟全身通、浅层催眠诱导与经络疏通</p>
+<div class="controls">
+<button class="btn-o" id="prevTrack">⏮ 上一曲</button>
+<button class="btn" id="playTrack">▶ 播放共振音频</button>
+<button class="btn-o" id="nextTrack">⏭ 下一曲</button>
+<label style="margin:0">音量 <input type="range" id="volume" min="0" max="100" value="60"></label>
+</div>
+<p style="margin-top:12px;font-size:.9rem">建议佩戴耳机聆听双耳节拍 · 循环播放</p>
+</div>
+</section>
+
+<section id="films">
+<div class="head"><h2>🎬 新科学影视矩阵（共 200 集完整编目）</h2><p>涵盖《新科学电影》（1-100集 · 宇宙能量本源与信息决定论体系）与《新科学应用电影》（1-100集 · 催眠、教育速成与身心实证）</p></div>
+<div class="tabs">
+<button class="tab on" id="tabTheory">新科学电影（100集）</button>
+<button class="tab" id="tabApp">新科学应用电影（100集）</button>
+</div>
+<input class="search" id="epSearch" type="text" placeholder="按集号或关键词检索全部 200 集剧目…">
+<div class="box detail">
+<h3 id="detailTitle">新科学电影 · 第 001 集</h3>
+<p id="detailBody">EP001 · 宇宙能量本源论：聚者成物，散则成能<br>导读：深入解析《新科学论》开篇核心命题，揭示光与能量的非时空本质及其对现代物理与生命科学的启示。</p>
+<div class="actions" style="justify-content:flex-start">
+<button class="btn" id="previewBtn">▶ 导读预览播放</button>
+<a class="btn-o" href="https://drive.google.com/drive/folders/1E4ss2CsyBsssa1NmQSZLRS3vl2llPMDo" target="_blank" rel="noopener">云盘原片直达 ↗</a>
+<button class="btn-o" id="prevEp">上一集</button>
+<button class="btn-o" id="nextEp">下一集</button>
+</div>
+<p id="previewStatus" style="margin-top:12px">当前待机 · 点击下方任意剧集卡片切换，或点击“导读预览播放”体验有声字幕导览。</p>
+</div>
+<div class="eps" id="epGrid"></div>
+</section>
+
+<section id="register">
+<div class="head"><h2>📋 个案调理与 NGH 认证咨询登记中心</h2><p>支持实时表单严格校验、唯一电子受理回执生成、本地记录管理及一键导出 JSON / CSV 档案</p></div>
+<div class="formgrid">
+<form class="box" id="regForm" novalidate>
+<label>真实姓名 / 称呼 *</label><input type="text" id="fName" autocomplete="name">
+<label>联系电话（含区号） *</label><input type="tel" id="fPhone" autocomplete="tel">
+<label>电子邮箱（接收回执与讲义） *</label><input type="email" id="fEmail" autocomplete="email">
+<label>所在城市 / 时区 *</label>
+<select id="fZone"><option value="">请选择所在区域与时区</option><option>美国洛杉矶 (PST/PDT)</option><option>美国纽约/美东 (EST/EDT)</option><option>中国大陆/港澳台 (CST UTC+8)</option><option>欧洲/英国 (GMT/CET)</option><option>其他国际地区</option></select>
+<label>咨询 / 课程意向方向 *</label>
+<select id="fIntent"><option value="">请选择意向项目</option><option>NGH美国国家催眠师证照班（10天双语集训）</option><option>东方特色经络点穴催眠与推拿增效班</option><option>《新教育论》英语单词/学科智慧速成特训</option><option>一对一身心调理与四维空间潜能咨询</option><option>《新科学论》学术交流与影视合作</option></select>
+<label>期望预约日期 *</label><input type="date" id="fDate">
+<label>面谈 / 授课方式 *</label>
+<select id="fMode"><option>Zoom 国际在线视频一对一</option><option>美国洛杉矶学院线下预约</option><option>电话 / 语音深度沟通</option></select>
+<label>现状与核心诉求描述（不少于8字） *</label><textarea id="fNote" rows="4"></textarea>
+<div class="check"><input type="checkbox" id="fAgree"><span>我已了解催眠属于非医疗身心教育与潜能开发服务，同意学院按隐私规范处理本次预约登记信息。 *</span></div>
+<div class="err" id="formErr"></div>
+<div class="actions" style="justify-content:flex-start">
+<button class="btn" type="submit">提交登记并生成电子回执</button>
+<button class="btn-o" type="button" id="clearForm">清空表单</button>
+</div>
+</form>
+<div class="box">
+<div class="rec-head"><h3>电子咨询受理回执单</h3><div class="mini-seal">新科学</div></div>
+<div style="color:var(--muted);font-size:.9rem;margin-bottom:10px">HUMAN NEW SPACE · 受理回执</div>
+<div class="receipt" id="receipt">等待提交生成
+
+填写左侧咨询登记表并点击“提交登记”，系统将自动生成带唯一编号的电子回执，支持复制与导出。</div>
+<div class="smallbtns">
+<button id="copyReceipt" type="button">📋 复制当前回执</button>
+<button id="exportJson" type="button">⬇ 导出全部 JSON</button>
+<button id="exportCsv" type="button">⬇ 导出全部 CSV</button>
+</div>
+<p style="color:var(--muted);margin-top:16px"><span id="recordCount">本地已存档登记记录（0 条）</span> <button id="clearRecords" type="button" style="background:none;border:none;color:var(--gold2);cursor:pointer;font-size:.95rem">清空存档</button></p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>人类新空间-四维空间技术Hypnosis · 美国洛杉矶应用研究学院（Los Angeles Institute of Applied Research）</p>
+<p>理论基石：《新科学论（宇宙能源本原论与宇宙信息决定论）》· 1999年2月18日 水木清华 Philosophy 精华区 · 印信：</p>
+</footer>
+
+<script>
+"use strict";
+/* ---------- 五分钟全身通 ---------- */
+var STAGES=[
+{name:"松静调息与意识归零",short:"松静入定",desc:"双脚平放地面，脊柱自然竖直，轻闭双眼。吸气4秒接纳宇宙清澈能量，呼气6秒释放肩颈与眉心紧绷……"},
+{name:"百会贯顶 · 头顶能量汇聚",short:"百会贯顶",desc:"注意力轻放头顶百会，想象清澈能量自上而下贯注，头脑清明，杂念如云散开……"},
+{name:"任督通畅 · 膻中神阙关元",short:"任督通畅",desc:"呼吸沉入膻中、神阙、关元一线，任督二脉缓缓通畅，胸腹温暖舒展……"},
+{name:"四肢微循环 · 劳宫涌泉",short:"四肢微循环",desc:"能量流向双手劳宫与双脚涌泉，指尖脚心微微发热，全身微循环被唤醒……"},
+{name:"清醒回元 · 收功归元",short:"清醒回元",desc:"深吸一口气，搓热双手轻抚面部，缓缓睁眼，带着清醒与能量回到当下。"}
 ];
-const realEpisodes = {"70": "1UzZLxKajzGEc5Xz0XJ0ipfeC1LGPMyka", "68": "1f8PFSVTrrfD4ZzG0GYC2DAs-AkoNqEU0", "61": "1eyK2NWRrchonxoU4BL1pX2CiGMWXKQ4o", "59": "19TgiwBCR7KuA-nQXo0iiffJFGuuHI5LF", "60": "1thJqrdB_olq8sA6Otd6x3lAeLO3FAhHD", "66": "1zw4MULrSR3tDu88oWBiNw6dHWxDd2Xti", "62": "1EjWMMo0yaBmlE7almKeFOZwGDaaogKMs", "65": "1vYONlYnntpQQE_9lSinB5l8DNrQr9KFE", "63": "1XNfuYNwAK0W01AaOCpcNuUA-Gvsy5DzQ", "64": "11C_gLKO-ao2PMIjlwut8IVsI_eihA09L", "53": "1bvUTyf9yepQYZZHCCdyYA6Uz2XrYrGo4", "56": "1fbU_H8wWhNkhkJh4Cex5rmWmkgM6UZa_", "57": "1UaTtRU6K45HfuCWPdq1ZdSxbLTb3psIl", "52": "1N6QAgpiyyqJXgibCEibAjkGLL9vjuxAD", "54": "18pWr7n1C_0WFDhBFnzaf7jTbmg3dCjRc", "55": "12XACUi3EN1WhuTNAvSicd4g3hTg9heKz", "51": "1eJOETeHKygbXijxKXTTnNkjWbRc8MlvG", "58": "1m_zeoUZHY5mIAsMwvwl_rp2ePytpBbzB", "43": "1NYDEBmchC8nMW-lDS7CAnwHwhV2QuTMc", "48": "13O_upjBFJMnjK4XVf9ky04fH5XERN9o6", "50": "1LCVeFQXjXtJDwSNVbmbS3QADe3VsD-qU", "45": "1JCZd8s2ESBCIh4ZNyT0HFmj8T0wLRq1p", "47": "1MQRzKpfonHxROYS2mFheek5WPm7HMKMt", "49": "18V3pYHbiAHCNSZAqzfsxjkbMeEOIxJgo", "46": "1XpuYuOb4N-GnNmLuF85gOEsOPk3mN98z", "44": "1Kyp-3zamGGVHoG76A7sWnG_TFLy_deuN", "38": "1_vffvrD-0PU2V8vk3tvwCn5NZfRP_-RH", "41": "1_UbU1IGd_y7-XwJ6-hMTUNHiJzk3PKGe", "42": "1LHqbpni_GH71oWycNIC9Y7g8rakXUfJm", "40": "1exh38pvAfDwvdpm9iek1Ojj_PJ4Xq5es", "37": "1MqOLzHf8nuIJR-cPqVuGS3XkV1yK0_-R", "39": "1O8gn6w07JTkPT124uPSYdsgpR3iBGNJr", "36": "1AqE8GGncFGSXwGR_OagRebBIwAoC-5hU", "35": "1aubDbx259JYhZkavnP0D3DCqUx_5zN4F", "29": "17z0Sol6UcKNWClJDJY2Qci3HFbTbiTzl", "33": "1Wt4YhP40We_3cnHyI9P4by_-2_zLYGAI", "28": "1bEQtakqpob9RRMeY4O28aBSNFH7ripN0", "34": "1Hp-b_iw8aWxRoWUiH-oXCjqz8xYQCZ6Z", "32": "1MoTZzaaZjX3N8A4meG61zrAmtVG2Fkmc", "27": "1yOHIbR7kNDWPT5lcMZVfygaMo73RWai6", "30": "1amvQi63KgS5k2iVyc2tmd-qwJNXmKpu8", "31": "1sogtJScMI2Gpx9NdHgaKzb781a5kMAyN", "24": "1MnNOY6gFdoZKDbeBVMVd1-Db4pAAK3Lv", "23": "1E_jOLAJTQ4Qm7XPi6K8kmECV2EwVRR3N", "25": "1QYO4bKqCdv1aKJ2MuCZz1M0x8Z7PyN4I", "26": "1yEifGJ7oTnuHu01DxdvPoSIdRNjx4NXH", "21": "1PtXYyzdCmvNDshjm2Jw0zrGvSTseHWYC", "20": "1eWYyjPk7OrEQ_RVnWFBHmd9xkP-LkJEF", "22": "1Wb4W7pJv4BKMZi35CNAcWTA1AJ74PMvp", "19": "11AWsxBb8_0s-KPwBBnYS_iUT7KMY07Y5", "15": "1f92B-z5UKsWSqG7C-0_mAq7VyUJaLen9", "16": "1VEZzL3VyOPZMZ_Eqgzbu8YRUGKBlbQmY", "17": "1vrpWQrhssyjiZvN42H-fbBBE5z6pjCeL", "12": "1cUTGrl6gmH1Wblxk16d_pgHvewPt4RVg", "14": "1-OMmP1o8vO2TI2H2-Fk0Qa24uw0QdEVl", "13": "1eS7QTgrAZlO1fSc2yph3wIhyUv0yjRat", "18": "1TKVhkUvrprNrFLCo79TJ7BiP7HPzt6uk", "11": "1qI1Lvf7IXHO43lAecSwZZWvVQF5NSQAX", "10": "1r7Jl00UiZIjSHm-ad7CBmtsB9O5yTK0C", "9": "1awviV67L75E89r3UvZyRyqKFvtnuQX34", "1": "1OR_vzVFaOIxOKO36UH_qVr7Rj81ESkR2", "8": "11q3lsBTjRmEj9Tz1M4yQDki8VKxnXmM5", "7": "1RzBg0JVUsB2qaKCLGjTzQVtx8afFQsAr", "6": "1hN_A89zZvJamT-6j1oWrdErx7YlWubYe", "5": "1eC9H4-CaQ-91RFpc1DqySCdaXHRG2RXl", "4": "16BTT3pTKWOJf_VEDG63epmbbVEAOQU5Q", "3": "1LKWCxJIZExP1Twxc52rOS9MWknfhSs-0", "2": "1-w6jHeBzbl7U4VaRw8CdxfAud-rGaOQT"};
-let currentEp = 1;
-function getArcInfo(ep) { return arcThemes.find(a => ep >= a.range[0] && ep <= a.range[1]) || arcThemes[0];}
-function loadEpisode(ep) {
-currentEp = ep;
-const arc = getArcInfo(ep);
-document.getElementById('dramaMeta').textContent = `正在播放：第 ${ep} 集 / 共 200 集 · ${arc.name}`;
-document.getElementById('dramaTitle').textContent = `第 ${ep} 集：《生命全息》新科学剧场特别呈现`;
-document.getElementById('dramaScript').textContent =
-`${arc.desc} 在第 ${ep} 集的剧情中，主角团通过深度放松与全息信息调频，进一步验证了“能量即本体、信息定形态”的核心法则。`;
-document.querySelectorAll('.ep-btn').forEach((btn, idx) => { btn.classList.toggle('active', idx + 1 === ep);});
-const player = document.getElementById('dramaPlayer');
-if (realEpisodes[ep]) {
-player.innerHTML = '<iframe src="https://drive.google.com/file/d/' + realEpisodes[ep] + '/preview" style="width:100%;aspect-ratio:16/9;border:0;border-radius:8px;" allow="autoplay; fullscreen" allowfullscreen></iframe>';
-document.getElementById('dramaTitle').textContent = '第 ' + ep + ' 集：新科学电影（中文版）';
-} else { player.innerHTML = ''; }
+var TOTAL=300, remain=TOTAL, timerId=null, curStage=-1;
+var clockEl=document.getElementById("clock"), stageNameEl=document.getElementById("stageName"),
+stageDescEl=document.getElementById("stageDesc"), barEl=document.getElementById("barFill"),
+statusEl=document.getElementById("timerStatus");
+var grid=document.getElementById("stageGrid");
+STAGES.forEach(function(s,i){
+var d=document.createElement("div"); d.className="stage"; d.id="stage"+i;
+d.innerHTML="<b>"+(i+1)+". "+s.short+"</b><small>0"+i+":00 - 0"+(i+1)+":00</small>";
+d.onclick=function(){ jumpStage(i);};
+grid.appendChild(d);
+});
+function fmt(sec){ var m=Math.floor(sec/60), s=sec%60; return (m<10?"0":"")+m+":"+(s<10?"0":"")+s;}
+function speak(text){
+if(!document.getElementById("voiceToggle").checked) return;
+if(!("speechSynthesis" in window)) return;
+window.speechSynthesis.cancel();
+var u=new SpeechSynthesisUtterance(text); u.lang="zh-CN"; u.rate=0.92;
+window.speechSynthesis.speak(u);
 }
-function changeEpisode(delta) {
-let next = currentEp + delta;
-if (next < 1) next = 200;
-if (next > 200) next = 1;
-loadEpisode(next);
+var audioCtx=null;
+function bell(){
+if(!document.getElementById("bellToggle").checked) return;
+try{
+audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();
+var o=audioCtx.createOscillator(), g=audioCtx.createGain();
+o.frequency.value=864; o.type="sine";
+g.gain.setValueAtTime(0.18,audioCtx.currentTime);
+g.gain.exponentialRampToValueAtTime(0.0001,audioCtx.currentTime+1.6);
+o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime+1.7);
+}catch(e){}
 }
-const grid = document.getElementById('episodeGrid');
-for (let i = 1; i <= 200; i++) {
-const btn = document.createElement('button');
-btn.className = 'ep-btn' + (i === 1? ' active': '');
-btn.textContent = `第${i}集` + (realEpisodes[i] ? ' ▶' : '');
-btn.onclick = () => loadEpisode(i);
-grid.appendChild(btn);
+function renderTimer(){
+clockEl.textContent=fmt(remain);
+barEl.style.width=((TOTAL-remain)/TOTAL*100)+"%";
+var idx=remain<=0?4:Math.min(4,Math.floor((TOTAL-remain)/60));
+if(idx!==curStage){
+curStage=idx;
+stageNameEl.textContent="阶段 "+(idx+1)+" / 5 · "+STAGES[idx].name;
+stageDescEl.textContent=STAGES[idx].desc;
+STAGES.forEach(function(_,i){ document.getElementById("stage"+i).classList.toggle("on",i===idx);});
+if(timerId){ bell(); speak(STAGES[idx].name+"。"+STAGES[idx].desc);}
 }
-loadEpisode(1);
+}
+function tick(){
+if(remain>0){ remain--; renderTimer();}
+if(remain<=0){ stopTimer(); statusEl.textContent="导引完成 · 清醒回元"; bell(); speak("五分钟全身通完成，清醒回元。");}
+}
+function startTimer(){
+if(timerId) return;
+if(remain<=0) remain=TOTAL;
+statusEl.textContent="导引进行中 · 全程 05:00（300秒）";
+curStage=-1; renderTimer(); bell();
+speak(STAGES[curStage].name+"。"+STAGES[curStage].desc);
+timerId=setInterval(tick,1000);
+}
+function stopTimer(){ if(timerId){ clearInterval(timerId); timerId=null;}}
+function jumpStage(i){ remain=TOTAL-i*60; curStage=-1; renderTimer(); statusEl.textContent="已跳转至阶段 "+(i+1)+" · "+STAGES[i].short;}
+document.getElementById("startBtn").onclick=startTimer;
+document.getElementById("pauseBtn").onclick=function(){ stopTimer(); statusEl.textContent="已暂停 · 剩余 "+fmt(remain); if("speechSynthesis" in window) window.speechSynthesis.cancel();};
+document.getElementById("resetBtn").onclick=function(){ stopTimer(); remain=TOTAL; curStage=-1; renderTimer(); statusEl.textContent="准备就绪 · 全程 05:00（300秒）"; if("speechSynthesis" in window) window.speechSynthesis.cancel();};
+renderTimer(); curStage=0;
+
+/* ---------- 共振音乐（WebAudio 双耳节拍） ---------- */
+var TRACKS=[
+{meta:"Alpha 放松波 · 8.5Hz / 432Hz 基底",name:"《四维空间·能量归元曲》",desc:"适用于五分钟全身通、浅层催眠诱导与经络疏通",base:432,beat:8.5},
+{meta:"Theta 深层波 · 6Hz / 432Hz 基底",name:"《潜意识信息重编程》",desc:"适用于深度催眠放松与潜意识指令写入",base:432,beat:6},
+{meta:"Delta 修复波 · 3Hz / 396Hz 基底",name:"《生命能量有序化》",desc:"适用于睡前放松与身心修复",base:396,beat:3}
+];
+var trackIdx=0, playing=false, nodes=null, masterGain=null;
+function showTrack(){
+var t=TRACKS[trackIdx];
+document.getElementById("trackMeta").textContent=t.meta;
+document.getElementById("trackName").textContent=t.name;
+document.getElementById("trackDesc").textContent=t.desc;
+}
+function stopAudio(){
+if(nodes){ nodes.forEach(function(n){ try{n.stop();}catch(e){} try{n.disconnect();}catch(e){}}); nodes=null;}
+playing=false; document.getElementById("playTrack").textContent="▶ 播放共振音频";
+}
+function playAudio(){
+try{
+audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();
+if(audioCtx.state==="suspended") audioCtx.resume();
+stopAudio();
+var t=TRACKS[trackIdx];
+masterGain=audioCtx.createGain();
+masterGain.gain.value=document.getElementById("volume").value/100*0.22;
+masterGain.connect(audioCtx.destination);
+var merger=audioCtx.createChannelMerger(2); merger.connect(masterGain);
+var oL=audioCtx.createOscillator(), oR=audioCtx.createOscillator(), oH=audioCtx.createOscillator();
+var gH=audioCtx.createGain(); gH.gain.value=0.25;
+oL.frequency.value=t.base; oR.frequency.value=t.base+t.beat; oH.frequency.value=t.base*2;
+oL.type=oR.type=oH.type="sine";
+var pL=audioCtx.createStereoPanner?audioCtx.createStereoPanner():null;
+var pR=audioCtx.createStereoPanner?audioCtx.createStereoPanner():null;
+if(pL&&pR){ pL.pan.value=-1; pR.pan.value=1; oL.connect(pL); pL.connect(masterGain); oR.connect(pR); pR.connect(masterGain);}
+else{ oL.connect(masterGain); oR.connect(masterGain);}
+oH.connect(gH); gH.connect(masterGain);
+oL.start(); oR.start(); oH.start();
+nodes=[oL,oR,oH]; playing=true;
+document.getElementById("playTrack").textContent="⏸ 暂停共振音频";
+}catch(e){ document.getElementById("trackDesc").textContent="当前浏览器不支持 WebAudio 音频合成。";}
+}
+document.getElementById("playTrack").onclick=function(){ playing?stopAudio():playAudio();};
+document.getElementById("prevTrack").onclick=function(){ trackIdx=(trackIdx+TRACKS.length-1)%TRACKS.length; showTrack(); if(playing) playAudio();};
+document.getElementById("nextTrack").onclick=function(){ trackIdx=(trackIdx+1)%TRACKS.length; showTrack(); if(playing) playAudio();};
+document.getElementById("volume").oninput=function(){ if(masterGain) masterGain.gain.value=this.value/100*0.22;};
+showTrack();
+
+/* ---------- 200集影视矩阵 ---------- */
+var THEORY_TOPICS=["宇宙能量本源论：聚者成物，散则成能","宇宙信息决定论：信息是系统控制因素","能量—信息二元坐标系","意识—潜意识信息控制系统","非时空的能量与信息","物质是能量的聚合形式","催眠即潜意识信息重编程","经络导引与能量有序化","四维空间与生命能量唤醒","新教育论：智慧速成的系统方法"];
+var APP_TOPICS=["催眠放松与身心实证","经络点穴催眠融合教学","英语单词速记实证","盲打半小时速成","中医推拿减负增效","站桩导引与能量疏通","五分钟全身通实修","潜能开发个案调理","NGH认证培训实录","新科学应用综合实证"];
+function pad3(n){ return (n<10?"00":n<100?"0":"")+n;}
+var series="theory", curEp=1;
+function epTitle(s,n){
+var topics=s==="theory"?THEORY_TOPICS:APP_TOPICS;
+return topics[(n-1)%topics.length];
+}
+function renderEps(){
+var q=document.getElementById("epSearch").value.trim();
+var gridEl=document.getElementById("epGrid"); gridEl.innerHTML="";
+var count=0;
+["theory","app"].forEach(function(s){
+for(var n=1;n<=100;n++){
+var label=(s==="theory"?"新科学电影":"新科学应用电影")+" · 第 "+pad3(n)+" 集";
+var title=epTitle(s,n);
+if(q && (label+title+String(n)).indexOf(q)<0) continue;
+if(!q && s!==series) continue;
+count++;
+(function(s2,n2){
+var d=document.createElement("div");
+d.className="ep"+((s2===series&&n2===curEp)?" on":"");
+d.innerHTML="<b>"+(s2==="theory"?"新科学电影":"新科学应用电影")+" 第"+pad3(n2)+"集</b><span>"+title+"</span>";
+d.onclick=function(){ selectEp(s2,n2);};
+gridEl.appendChild(d);
+})(s,n);
+}
+});
+if(count===0) gridEl.innerHTML="<p style='color:var(--muted)'>未检索到对应剧目，请换个集号或关键词。</p>";
+}
+function selectEp(s,n){
+series=s; curEp=n;
+document.getElementById("tabTheory").classList.toggle("on",s==="theory");
+document.getElementById("tabApp").classList.toggle("on",s==="app");
+var name=s==="theory"?"新科学电影":"新科学应用电影";
+document.getElementById("detailTitle").textContent=name+" · 第 "+pad3(n)+" 集";
+var guide=(s==="theory"&&n===1)
+?"导读：深入解析《新科学论》开篇核心命题，揭示光与能量的非时空本质及其对现代物理与生命科学的启示。"
+:"导读："+(s==="theory"?"宇宙能量本源与信息决定论体系":"催眠、教育速成与身心实证")+" · 第"+n+"集，完整原片见云盘目录。";
+document.getElementById("detailBody").innerHTML="EP"+pad3(n)+" · "+epTitle(s,n)+"<br>"+guide;
+document.getElementById("previewStatus").textContent="已选集："+name+" 第"+pad3(n)+"集 · 点击“导读预览播放”体验有声字幕导览，或云盘原片直达。";
+renderEps();
+}
+document.getElementById("tabTheory").onclick=function(){ selectEp("theory",curEp);};
+document.getElementById("tabApp").onclick=function(){ selectEp("app",curEp);};
+document.getElementById("epSearch").oninput=renderEps;
+document.getElementById("prevEp").onclick=function(){ selectEp(series,curEp>1?curEp-1:100);};
+document.getElementById("nextEp").onclick=function(){ selectEp(series,curEp<100?curEp+1:1);};
+document.getElementById("previewBtn").onclick=function(){
+var name=series==="theory"?"新科学电影":"新科学应用电影";
+var text=name+"第"+curEp+"集，"+epTitle(series,curEp)+"。";
+document.getElementById("previewStatus").textContent="▶ 导读预览播放中："+text;
+if("speechSynthesis" in window){
+window.speechSynthesis.cancel();
+var u=new SpeechSynthesisUtterance(text); u.lang="zh-CN"; u.rate=0.95;
+window.speechSynthesis.speak(u);
+}
+};
+selectEp("theory",1);
+
+/* ---------- 咨询登记 ---------- */
+var LS_KEY="newwish_v2_records";
+function loadRecords(){ try{ return JSON.parse(localStorage.getItem(LS_KEY)||"[]");}catch(e){ return [];}}
+function saveRecords(r){ try{ localStorage.setItem(LS_KEY,JSON.stringify(r));}catch(e){}}
+function refreshCount(){ document.getElementById("recordCount").textContent="本地已存档登记记录（"+loadRecords().length+" 条）";}
+var lastReceipt="";
+document.getElementById("regForm").onsubmit=function(ev){
+ev.preventDefault();
+var name=document.getElementById("fName").value.trim(),
+phone=document.getElementById("fPhone").value.trim(),
+email=document.getElementById("fEmail").value.trim(),
+zone=document.getElementById("fZone").value,
+intent=document.getElementById("fIntent").value,
+date=document.getElementById("fDate").value,
+mode=document.getElementById("fMode").value,
+note=document.getElementById("fNote").value.trim(),
+agree=document.getElementById("fAgree").checked,
+err=document.getElementById("formErr");
+function fail(m){ err.textContent=m;}
+if(!name) return fail("请填写真实姓名 / 称呼。");
+if(phone.replace(/[^0-9]/g,"").length<7) return fail("请填写有效联系电话（含区号）。");
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail("请填写有效电子邮箱。");
+if(!zone) return fail("请选择所在城市 / 时区。");
+if(!intent) return fail("请选择咨询 / 课程意向方向。");
+if(!date) return fail("请选择期望预约日期。");
+if(note.length<8) return fail("现状与核心诉求描述不少于8字。");
+if(!agree) return fail("请勾选同意隐私规范后再提交。");
+err.textContent="";
+var now=new Date();
+var no="HNS-"+now.getFullYear()+pad3(now.getMonth()+1).slice(1)+pad3(now.getDate()).slice(1)+"-"+now.getTime().toString(36).toUpperCase();
+var rec={receiptNo:no,name:name,phone:phone,email:email,zone:zone,intent:intent,date:date,mode:mode,note:note,submittedAt:now.toISOString()};
+var records=loadRecords(); records.push(rec); saveRecords(records); refreshCount();
+lastReceipt="HUMAN NEW SPACE · 电子咨询受理回执\n受理编号："+no+"\n姓名 / 称呼："+name+"\n联系电话："+phone+"\n电子邮箱："+email+"\n所在城市 / 时区："+zone+"\n意向方向："+intent+"\n期望预约日期："+date+"\n面谈 / 授课方式："+mode+"\n现状与核心诉求："+note+"\n提交时间："+now.toLocaleString()+"\n学院：美国洛杉矶应用研究学院 · 印信";
+document.getElementById("receipt").textContent=lastReceipt;
+};
+document.getElementById("clearForm").onclick=function(){ document.getElementById("regForm").reset(); document.getElementById("formErr").textContent="";};
+document.getElementById("copyReceipt").onclick=function(){
+var text=lastReceipt||document.getElementById("receipt").textContent;
+if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(text);}
+document.getElementById("receipt").textContent=text+"\n\n（回执已复制）";
+};
+function download(filename,content,type){
+var a=document.createElement("a");
+a.href=URL.createObjectURL(new Blob([content],{type:type}));
+a.download=filename; document.body.appendChild(a); a.click(); a.remove();
+}
+document.getElementById("exportJson").onclick=function(){ download("newwish-records.json",JSON.stringify(loadRecords(),null,2),"application/json");};
+document.getElementById("exportCsv").onclick=function(){
+var rows=[["receiptNo","name","phone","email","zone","intent","date","mode","note","submittedAt"]];
+loadRecords().forEach(function(r){ rows.push([r.receiptNo,r.name,r.phone,r.email,r.zone,r.intent,r.date,r.mode,r.note,r.submittedAt]);});
+var csv=rows.map(function(row){ return row.map(function(c){ return '"'+String(c==null?"":c).replace(/"/g,'""')+'"';}).join(",");}).join("\n");
+download("newwish-records.csv","\ufeff"+csv,"text/csv;charset=utf-8");
+};
+document.getElementById("clearRecords").onclick=function(){ saveRecords([]); refreshCount();};
+refreshCount();
 </script>
 </body>
 </html>
