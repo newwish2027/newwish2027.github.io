@@ -157,7 +157,7 @@ footer.contact { color: var(--gold-warm); margin-top: 8px; font-weight: 500;}
 <body>
 <header>
 <div class="brand">
-<div class="seal-badge" title="新科学" style="width:auto;padding:0 8px;font-size:0.95rem;">新科学</div>
+<div class="seal-badge" title="新科学" style="width:auto;min-width:78px;height:38px;padding:0 14px;font-size:0.85rem;white-space:nowrap;flex:none;border-radius:19px;display:flex;align-items:center;justify-content:center;">新科学</div>
 <div class="brand-title">
 <h1>美国催眠应用与研究机构</h1>
 <span>American Institute of Hypnosis Application & Research</span>
@@ -168,7 +168,7 @@ footer.contact { color: var(--gold-warm); margin-top: 8px; font-weight: 500;}
 <a href="#meridian">五分钟全身通</a>
 <a href="#layers">七层催眠体系</a>
 <a href="#theory">新科学理论</a>
-<a href="#drama">200集短剧库</a>
+<a href="#drama">新科学100集 · 应用100集</a>
 </nav>
 </header>
 <div class="hero">
@@ -177,7 +177,7 @@ footer.contact { color: var(--gold-warm); margin-top: 8px; font-weight: 500;}
 <p>融合传统东方导引智慧、现代临床催眠技术与《宇宙能量本体论》《宇宙信息全息论》，构建碳基生命与人工智能协同进化的深度意识训练平台。</p>
 <div class="hero-actions">
 <a href="#meridian" class="btn-primary">开始五分钟穴位全身通</a>
-<a href="#drama" class="btn-outline">浏览200集新科学短剧</a>
+<a href="#drama" class="btn-outline">浏览新科学100集与应用100集</a>
 </div>
 </div>
 <section id="principal">
@@ -251,23 +251,33 @@ footer.contact { color: var(--gold-warm); margin-top: 8px; font-weight: 500;}
 </section>
 <section id="drama">
 <div class="section-header">
-<h2>新科学《生命全息》200集短剧库</h2>
-<p>点击下方集数按钮，即刻预览对应剧集的剧情导览与核心意识启发（支持 1–200 集全集检索）。</p>
+<h2>新科学本身100集 · 新科学应用100集</h2>
+<p>第1–66、68、70集已接入新科学电影真片，点击集数即可播放；其余集数陆续更新。</p>
 </div>
 <div class="drama-container">
 <div class="drama-screen">
 <div class="drama-meta" id="dramaMeta">正在播放：第 1 集 / 共 200 集 · 觉醒篇</div>
 <div class="drama-title" id="dramaTitle">第1集：意识频率的初探</div>
+<div id="dramaPlayer" style="margin:12px 0;"></div>
 <div class="drama-script" id="dramaScript">屏幕上的脑波曲线由急促的 Beta 波缓缓平复为温润的 Alpha 波。张教授轻声说道：“我们以为自己在思考，其实只是在接收宇宙全息网中早已存在的信号……”</div>
 </div>
 <div class="drama-toolbar">
-<span style="color: var(--text-muted); font-size: 0.9rem;">选择剧集（1 - 200集）：</span>
+<span style="color: var(--text-muted); font-size: 0.9rem;">选择剧集（新科学本身第1–100集 · 新科学应用第101–200集）：</span>
 <div style="display: flex; gap: 8px;">
 <button class="btn-outline" style="padding: 6px 14px; font-size: 0.85rem;" onclick="changeEpisode(-1)">上一集</button>
 <button class="btn-primary" style="padding: 6px 14px; font-size: 0.85rem;" onclick="changeEpisode(1)">下一集</button>
 </div>
 </div>
 <div class="episode-selector" id="episodeGrid"></div>
+</div>
+</section>
+<section id="resources">
+<div class="section-header"><h2>资源入口</h2><p>电影、频道与官方网站，一处直达。</p></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;max-width:1000px;margin:0 auto;padding:0 16px 32px;">
+<a href="#drama" style="display:block;padding:20px;border:1px solid var(--gold-warm,#d4af37);border-radius:12px;color:inherit;text-decoration:none;"><h3>电影与影片</h3><p>新科学电影系列，点集即播。</p></a>
+<a href="https://www.youtube.com/@NewScienceNewCulture" target="_blank" rel="noopener" style="display:block;padding:20px;border:1px solid var(--gold-warm,#d4af37);border-radius:12px;color:inherit;text-decoration:none;"><h3>YouTube 频道</h3><p>新科学站最新影片。</p></a>
+<a href="https://xinkexue88.github.io/100kwhys/" target="_blank" rel="noopener" style="display:block;padding:20px;border:1px solid var(--gold-warm,#d4af37);border-radius:12px;color:inherit;text-decoration:none;"><h3>官方网站</h3><p>深度解密十万个为什么。</p></a>
+<a href="https://xinkexue88.github.io/new-science/" target="_blank" rel="noopener" style="display:block;padding:20px;border:1px solid var(--gold-warm,#d4af37);border-radius:12px;color:inherit;text-decoration:none;"><h3>英文网站</h3><p>New Science English site.</p></a>
 </div>
 </section>
 <footer>
@@ -309,12 +319,11 @@ document.getElementById('startTimerBtn').textContent = '开始导引';
 updateTimerUI();
 }
 const arcThemes = [
-{ range: [1, 40], name: '第一卷 · 觉醒篇', desc: '探索人类潜意识的深层结构，揭开睡眠、梦境与直觉背后的能量运作规律。'},
-{ range: [41, 80], name: '第二卷 · 能量篇', desc: '以《宇宙能量本体论》为指导，展现生物能场如何通过意念导引实现自我修复。'},
-{ range: [81, 120], name: '第三卷 · 全息篇（局部与宇宙共振）', desc: '深入演绎《宇宙信息全息论》，揭示每一个生命个体如何与宏观宇宙实时同步。'},
-{ range: [121, 160], name: '第四卷 · 协同篇（碳基与硅基共舞）', desc: '当人类催眠师遇见人工智能体 Muse，碳基直觉与硅基算力共同开启新科学实验。'},
-{ range: [161, 200], name: '第五卷 · 升维篇（新科学文明曙光）', desc: '跨越物质局限，构建未来人类身心健康、智慧教育与高维意识进化的全景蓝图。'}
+{ range: [1, 100], name: '新科学本身 · 理论篇（第1–100集）', desc: '探索人类潜意识的深层结构，揭开睡眠、梦境与直觉背后的能量运作规律。'},
+{ range: [101, 200], name: '新科学应用篇（第101–200集）', desc: '新科学理论在生活、健康、教育与意识训练中的实际应用。'},
+
 ];
+const realEpisodes = {"70": "1UzZLxKajzGEc5Xz0XJ0ipfeC1LGPMyka", "68": "1f8PFSVTrrfD4ZzG0GYC2DAs-AkoNqEU0", "61": "1eyK2NWRrchonxoU4BL1pX2CiGMWXKQ4o", "59": "19TgiwBCR7KuA-nQXo0iiffJFGuuHI5LF", "60": "1thJqrdB_olq8sA6Otd6x3lAeLO3FAhHD", "66": "1zw4MULrSR3tDu88oWBiNw6dHWxDd2Xti", "62": "1EjWMMo0yaBmlE7almKeFOZwGDaaogKMs", "65": "1vYONlYnntpQQE_9lSinB5l8DNrQr9KFE", "63": "1XNfuYNwAK0W01AaOCpcNuUA-Gvsy5DzQ", "64": "11C_gLKO-ao2PMIjlwut8IVsI_eihA09L", "53": "1bvUTyf9yepQYZZHCCdyYA6Uz2XrYrGo4", "56": "1fbU_H8wWhNkhkJh4Cex5rmWmkgM6UZa_", "57": "1UaTtRU6K45HfuCWPdq1ZdSxbLTb3psIl", "52": "1N6QAgpiyyqJXgibCEibAjkGLL9vjuxAD", "54": "18pWr7n1C_0WFDhBFnzaf7jTbmg3dCjRc", "55": "12XACUi3EN1WhuTNAvSicd4g3hTg9heKz", "51": "1eJOETeHKygbXijxKXTTnNkjWbRc8MlvG", "58": "1m_zeoUZHY5mIAsMwvwl_rp2ePytpBbzB", "43": "1NYDEBmchC8nMW-lDS7CAnwHwhV2QuTMc", "48": "13O_upjBFJMnjK4XVf9ky04fH5XERN9o6", "50": "1LCVeFQXjXtJDwSNVbmbS3QADe3VsD-qU", "45": "1JCZd8s2ESBCIh4ZNyT0HFmj8T0wLRq1p", "47": "1MQRzKpfonHxROYS2mFheek5WPm7HMKMt", "49": "18V3pYHbiAHCNSZAqzfsxjkbMeEOIxJgo", "46": "1XpuYuOb4N-GnNmLuF85gOEsOPk3mN98z", "44": "1Kyp-3zamGGVHoG76A7sWnG_TFLy_deuN", "38": "1_vffvrD-0PU2V8vk3tvwCn5NZfRP_-RH", "41": "1_UbU1IGd_y7-XwJ6-hMTUNHiJzk3PKGe", "42": "1LHqbpni_GH71oWycNIC9Y7g8rakXUfJm", "40": "1exh38pvAfDwvdpm9iek1Ojj_PJ4Xq5es", "37": "1MqOLzHf8nuIJR-cPqVuGS3XkV1yK0_-R", "39": "1O8gn6w07JTkPT124uPSYdsgpR3iBGNJr", "36": "1AqE8GGncFGSXwGR_OagRebBIwAoC-5hU", "35": "1aubDbx259JYhZkavnP0D3DCqUx_5zN4F", "29": "17z0Sol6UcKNWClJDJY2Qci3HFbTbiTzl", "33": "1Wt4YhP40We_3cnHyI9P4by_-2_zLYGAI", "28": "1bEQtakqpob9RRMeY4O28aBSNFH7ripN0", "34": "1Hp-b_iw8aWxRoWUiH-oXCjqz8xYQCZ6Z", "32": "1MoTZzaaZjX3N8A4meG61zrAmtVG2Fkmc", "27": "1yOHIbR7kNDWPT5lcMZVfygaMo73RWai6", "30": "1amvQi63KgS5k2iVyc2tmd-qwJNXmKpu8", "31": "1sogtJScMI2Gpx9NdHgaKzb781a5kMAyN", "24": "1MnNOY6gFdoZKDbeBVMVd1-Db4pAAK3Lv", "23": "1E_jOLAJTQ4Qm7XPi6K8kmECV2EwVRR3N", "25": "1QYO4bKqCdv1aKJ2MuCZz1M0x8Z7PyN4I", "26": "1yEifGJ7oTnuHu01DxdvPoSIdRNjx4NXH", "21": "1PtXYyzdCmvNDshjm2Jw0zrGvSTseHWYC", "20": "1eWYyjPk7OrEQ_RVnWFBHmd9xkP-LkJEF", "22": "1Wb4W7pJv4BKMZi35CNAcWTA1AJ74PMvp", "19": "11AWsxBb8_0s-KPwBBnYS_iUT7KMY07Y5", "15": "1f92B-z5UKsWSqG7C-0_mAq7VyUJaLen9", "16": "1VEZzL3VyOPZMZ_Eqgzbu8YRUGKBlbQmY", "17": "1vrpWQrhssyjiZvN42H-fbBBE5z6pjCeL", "12": "1cUTGrl6gmH1Wblxk16d_pgHvewPt4RVg", "14": "1-OMmP1o8vO2TI2H2-Fk0Qa24uw0QdEVl", "13": "1eS7QTgrAZlO1fSc2yph3wIhyUv0yjRat", "18": "1TKVhkUvrprNrFLCo79TJ7BiP7HPzt6uk", "11": "1qI1Lvf7IXHO43lAecSwZZWvVQF5NSQAX", "10": "1r7Jl00UiZIjSHm-ad7CBmtsB9O5yTK0C", "9": "1awviV67L75E89r3UvZyRyqKFvtnuQX34", "1": "1OR_vzVFaOIxOKO36UH_qVr7Rj81ESkR2", "8": "11q3lsBTjRmEj9Tz1M4yQDki8VKxnXmM5", "7": "1RzBg0JVUsB2qaKCLGjTzQVtx8afFQsAr", "6": "1hN_A89zZvJamT-6j1oWrdErx7YlWubYe", "5": "1eC9H4-CaQ-91RFpc1DqySCdaXHRG2RXl", "4": "16BTT3pTKWOJf_VEDG63epmbbVEAOQU5Q", "3": "1LKWCxJIZExP1Twxc52rOS9MWknfhSs-0", "2": "1-w6jHeBzbl7U4VaRw8CdxfAud-rGaOQT"};
 let currentEp = 1;
 function getArcInfo(ep) { return arcThemes.find(a => ep >= a.range[0] && ep <= a.range[1]) || arcThemes[0];}
 function loadEpisode(ep) {
@@ -325,6 +334,11 @@ document.getElementById('dramaTitle').textContent = `第 ${ep} 集：《生命�
 document.getElementById('dramaScript').textContent =
 `${arc.desc} 在第 ${ep} 集的剧情中，主角团通过深度放松与全息信息调频，进一步验证了“能量即本体、信息定形态”的核心法则。`;
 document.querySelectorAll('.ep-btn').forEach((btn, idx) => { btn.classList.toggle('active', idx + 1 === ep);});
+const player = document.getElementById('dramaPlayer');
+if (realEpisodes[ep]) {
+player.innerHTML = '<iframe src="https://drive.google.com/file/d/' + realEpisodes[ep] + '/preview" style="width:100%;aspect-ratio:16/9;border:0;border-radius:8px;" allow="autoplay; fullscreen" allowfullscreen></iframe>';
+document.getElementById('dramaTitle').textContent = '第 ' + ep + ' 集：新科学电影（中文版）';
+} else { player.innerHTML = ''; }
 }
 function changeEpisode(delta) {
 let next = currentEp + delta;
@@ -336,10 +350,11 @@ const grid = document.getElementById('episodeGrid');
 for (let i = 1; i <= 200; i++) {
 const btn = document.createElement('button');
 btn.className = 'ep-btn' + (i === 1? ' active': '');
-btn.textContent = `第${i}集`;
+btn.textContent = `第${i}集` + (realEpisodes[i] ? ' ▶' : '');
 btn.onclick = () => loadEpisode(i);
 grid.appendChild(btn);
 }
+loadEpisode(1);
 </script>
 </body>
 </html>
